@@ -30,6 +30,7 @@ export function LandingPage() {
 
     ]
     return (
+
         <Main>
             <Hero
                 title="Tu proximo vehiculo comienza aqui"

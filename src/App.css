@@ -5,6 +5,49 @@
   padding: 10px;
 }
 
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  background-color: #000;
+  width: 100%;
+  height: 70px;
+  padding: 15px 20px;
+  z-index: 99;
+}
+
+.logo {
+  width: 70px;
+  height: auto;
+  display: inline-block;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nav,
+.nav__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 300;
+}
+
+.nav__link:hover {
+  cursor: pointer;
+  color: var(--color-secondary);
+}
+
 .hero {
   width: 100%;
   height: 95vh;
@@ -770,6 +813,7 @@
     right: 12px;
   }
 }
+
 .accessory-catalog__header {
   padding: 20px 0 10px;
 }

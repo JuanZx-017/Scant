@@ -1,8 +1,12 @@
+import { Navigation } from "./Navigation";
 
 export function Main({ children }) {
     return (
-        <div className="main">
-            {children}
-        </div>
+        <>
+            <Navigation />
+            <div className="main">
+                {children}
+            </div>
+        </>
     );
 }

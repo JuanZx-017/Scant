@@ -64,7 +64,7 @@ export function AccesoriosPage() {
             <Hero
                 title="Equipa tu vehículo"
                 subtitle="Accesorios originales para cada aventura"
-                urlImage="/images/divisor_background001.jpg"
+                urlImage="/images/hero_background002.jpg"
             />
 
             <Section>
