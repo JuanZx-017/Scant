@@ -4,6 +4,8 @@ import { ButtonLink } from "../components/ButtonLink";
 import { Hero } from "../layouts/Hero";
 import { Main } from "../layouts/Main";
 import { Section } from "../layouts/Section";
+import { SectionDivisor } from "../layouts/SectionDivisor";
+import { SectionConfiguracionVehiculo } from "../layouts/SectionConfiguracionVehiculo";
 
 export function LandingPage() {
     const infoList = [
@@ -32,8 +34,9 @@ export function LandingPage() {
             <Hero
                 title="Tu proximo vehiculo comienza aqui"
                 subtitle="Obten 20% de descuento en tu primer vehiculo"
-                urlImage="/images/hero_background001.jpg">
-                <ButtonLink route="/configuracion-vehiculo" variant="primary">
+                urlImage="/images/hero_background001.jpg"
+            >
+                <ButtonLink route="/vehiculos" variant="primary">
                     Conducir Ahora
                 </ButtonLink>
             </Hero>
@@ -57,6 +60,8 @@ export function LandingPage() {
                     ))}
                 </div>
             </Section>
+            <SectionDivisor urlBackground="/images/divisor_background001.jpg" />
+            <SectionConfiguracionVehiculo />
         </Main>
     );
 }

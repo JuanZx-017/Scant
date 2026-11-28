@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import { LandingPage } from "./pages/LandingPage";
-import { ConfiguracionVehiculoPage } from "./pages/ConfiguracionVehiculoPage";
+import { VehiculosPage } from "./pages/VehiculosPage";
 
 export const router = createBrowserRouter([
     {
@@ -8,7 +8,7 @@ export const router = createBrowserRouter([
         element: <LandingPage />
     },
     {
-        path: "/configuracion-vehiculo",
-        element: <ConfiguracionVehiculoPage />
+        path: "/vehiculos",
+        element: <VehiculosPage />
     }
 ])
