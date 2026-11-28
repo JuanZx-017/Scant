@@ -34,7 +34,6 @@ const accesoriosPorVehiculo = agruparRelaciones(
 
 const ordenarAlfabeticamente = (a, b) => a.localeCompare(b, "es");
 
-// Une cada vehiculo con su modelo, marca, tipo de vehiculo, caracteristicas y accesorios.
 export const vehiculos = datos.vehiculos.map((vehiculo) => {
     const modelo = modelosPorId.get(vehiculo.modelo_id);
     const marca = modelo ? marcasPorId.get(modelo.marca_id) : undefined;

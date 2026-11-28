@@ -22,7 +22,6 @@ export function VehiculosPage() {
         setVehiculoSeleccionado(null);
     }, []);
 
-    // Los modelos se reducen segun la marca y el tipo de vehiculo elegidos.
     const modelosDisponibles = useMemo(() => {
         const modelos = vehiculos
             .filter((vehiculo) => !filtros.marca || vehiculo.marca === filtros.marca)
@@ -52,7 +51,6 @@ export function VehiculosPage() {
         setFiltros((filtrosActuales) => ({
             ...filtrosActuales,
             [campo]: valor,
-            // Al cambiar marca o tipo, el modelo anterior puede dejar de existir.
             ...(campo === "marca" || campo === "tipoVehiculo" ? { modelo: "" } : {}),
         }));
     }

@@ -132,10 +132,10 @@ npm run build
 ```text
 Scant/
 ├── public/
-│   └── images/                  # Imágenes estáticas del sitio
+│   └── images/
 ├── src/
-│   ├── assets/                  # Recursos internos
-│   ├── components/              # Componentes reutilizables
+│   ├── assets/
+│   ├── components/
 │   │   ├── AccessoryCard.jsx
 │   │   ├── AccessoryDetailModal.jsx
 │   │   ├── AccessoryFilters.jsx
@@ -144,24 +144,24 @@ Scant/
 │   │   ├── VehicleCard.jsx
 │   │   ├── VehicleDetailModal.jsx
 │   │   └── VehicleFilters.jsx
-│   ├── data/                    # Datos y transformaciones
+│   ├── data/
 │   │   ├── accesorios.js
 │   │   ├── datos.json
 │   │   └── vehiculos.js
-│   ├── layouts/                 # Estructuras de página reutilizables
+│   ├── layouts/
 │   │   ├── Hero.jsx
 │   │   ├── Main.jsx
 │   │   ├── Section.jsx
 │   │   ├── SectionConfiguracionVehiculo.jsx
 │   │   └── SectionDivisor.jsx
-│   ├── pages/                   # Vistas principales
+│   ├── pages/
 │   │   ├── AccesoriosPage.jsx
 │   │   ├── LandingPage.jsx
 │   │   └── VehiculosPage.jsx
-│   ├── App.css                  # Estilos globales y BEM
-│   ├── index.css                # Variables y estilos base
-│   ├── main.jsx                 # Punto de entrada
-│   └── router.jsx               # Configuración de rutas
+│   ├── App.css
+│   ├── index.css
+│   ├── main.jsx
+│   └── router.jsx
 ├── index.html
 ├── package.json
 └── vite.config.js

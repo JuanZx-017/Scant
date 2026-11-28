@@ -12,7 +12,6 @@ const compatiblesPorAccesorio = datos.vehiculo_accesorio.reduce((compatibles, re
     return compatibles;
 }, new Map());
 
-// Une cada accesorio con su categoria y los vehiculos con los que es compatible.
 export const accesorios = datos.accesorios.map((accesorio) => {
     const categoria = categoriasPorId.get(accesorio.categoria_id);
     const vehiculosCompatibles = (compatiblesPorAccesorio.get(accesorio.id) ?? [])
