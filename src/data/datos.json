@@ -1,2375 +1,1209 @@
 {
-  "vehiculos": [
+  "_aviso": "Datos ficticios generados con IA. No corresponden a personas ni inventario reales.",
+  "roles": [
     {
       "id": 1,
-      "placa": "DHL-117",
-      "color": "Gris Metálico",
-      "tipo_combustion": "Gasolina",
-      "precio": 100500000,
-      "foto": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 1,
-        "nombre": "Sedán"
-      },
-      "modelo": {
-        "id": 1,
-        "nombre": "Corolla",
-        "marca": {
-          "id": 1,
-          "nombre": "Toyota"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 7,
-            "nombre": "6 Airbags",
-            "descripcion": "Bolsas de aire frontales, laterales y de cortina",
-            "icono": "icon-airbag"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "nombre": "Administrador"
     },
     {
       "id": 2,
-      "placa": "GOW-134",
-      "color": "Negro Obsidiana",
-      "tipo_combustion": "Diésel",
-      "precio": 190000000,
-      "foto": "https://images.unsplash.com/photo-1441148345475-03a2e82f9719?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 3,
-        "nombre": "Pick-up"
-      },
-      "modelo": {
-        "id": 2,
-        "nombre": "Hilux",
-        "marca": {
-          "id": 1,
-          "nombre": "Toyota"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 6,
-            "nombre": "Tracción 4x4",
-            "descripcion": "Tracción integral con selector de terreno",
-            "icono": "icon-4x4"
-          },
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        }
-      ]
+      "nombre": "Asesor"
     },
     {
       "id": 3,
-      "placa": "JVH-151",
-      "color": "Rojo Rubí",
-      "tipo_combustion": "Gasolina",
-      "precio": 172500000,
-      "foto": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 3,
-        "nombre": "RAV4",
-        "marca": {
-          "id": 1,
-          "nombre": "Toyota"
-        },
-        "caracteristicas": [
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "nombre": "Cliente"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Carlos Ficticio",
+      "correo": "usuario1@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 1
+    },
+    {
+      "id": 2,
+      "nombre": "Laura Ejemplo",
+      "correo": "usuario2@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 2
+    },
+    {
+      "id": 3,
+      "nombre": "Marta Demo",
+      "correo": "usuario3@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 3
     },
     {
       "id": 4,
-      "placa": "MCS-168",
-      "color": "Azul Marino",
-      "tipo_combustion": "Eléctrico",
-      "precio": 105000000,
-      "foto": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 1,
-        "nombre": "Sedán"
-      },
-      "modelo": {
-        "id": 4,
-        "nombre": "Mazda 3",
-        "marca": {
-          "id": 2,
-          "nombre": "Mazda"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 5,
-            "nombre": "Techo Panorámico",
-            "descripcion": "Techo corredizo de cristal con filtro UV",
-            "icono": "icon-sunroof"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        }
-      ]
+      "nombre": "Andrés Prueba",
+      "correo": "usuario4@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 3
     },
     {
       "id": 5,
-      "placa": "PJD-185",
-      "color": "Plata Brillante",
-      "tipo_combustion": "Híbrido",
-      "precio": 150500000,
-      "foto": "https://images.unsplash.com/photo-1568844293986-8d0400bd4745?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 5,
-        "nombre": "CX-5",
-        "marca": {
-          "id": 2,
-          "nombre": "Mazda"
-        },
-        "caracteristicas": [
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          },
-          {
-            "id": 7,
-            "nombre": "6 Airbags",
-            "descripcion": "Bolsas de aire frontales, laterales y de cortina",
-            "icono": "icon-airbag"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "nombre": "Sofía Muestra",
+      "correo": "usuario5@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 3
+    }
+  ],
+  "marcas": [
+    {
+      "id": 1,
+      "nombre": "Honda",
+      "urlImage": "/images/brand_image001.png"
+    },
+    {
+      "id": 2,
+      "nombre": "Chevrolet",
+      "urlImage": "/images/brand_image002.png"
+    },
+    {
+      "id": 3,
+      "nombre": "Yamaha",
+      "urlImage": "/images/brand_image003.png"
+    },
+    {
+      "id": 4,
+      "nombre": "Suzuki",
+      "urlImage": "/images/brand_image004.png"
+    },
+    {
+      "id": 5,
+      "nombre": "Mazda",
+      "urlImage": "/images/brand_image005.png"
+    }
+  ],
+  "tipos_vehiculo": [
+    {
+      "id": 1,
+      "nombre": "Sedán"
+    },
+    {
+      "id": 2,
+      "nombre": "SUV"
+    },
+    {
+      "id": 3,
+      "nombre": "Pickup"
+    },
+    {
+      "id": 4,
+      "nombre": "Hatchback"
+    }
+  ],
+  "modelos": [
+    {
+      "id": 1,
+      "nombre": "Mazda 3",
+      "marca_id": 1,
+      "tipo_vehiculo_id": 1
+    },
+    {
+      "id": 2,
+      "nombre": "CX-30",
+      "marca_id": 1,
+      "tipo_vehiculo_id": 2
+    },
+    {
+      "id": 3,
+      "nombre": "Corolla",
+      "marca_id": 2,
+      "tipo_vehiculo_id": 1
+    },
+    {
+      "id": 4,
+      "nombre": "Hilux",
+      "marca_id": 2,
+      "tipo_vehiculo_id": 3
+    },
+    {
+      "id": 5,
+      "nombre": "Onix",
+      "marca_id": 3,
+      "tipo_vehiculo_id": 4
     },
     {
       "id": 6,
-      "placa": "SQO-202",
-      "color": "Verde Oliva",
-      "tipo_combustion": "Gasolina",
-      "precio": 77000000,
-      "foto": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 4,
-        "nombre": "Hatchback"
-      },
-      "modelo": {
-        "id": 6,
-        "nombre": "Onix",
-        "marca": {
-          "id": 3,
-          "nombre": "Chevrolet"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "nombre": "Tracker",
+      "marca_id": 3,
+      "tipo_vehiculo_id": 2
     },
     {
       "id": 7,
-      "placa": "VXZ-219",
-      "color": "Blanco Perlado",
-      "tipo_combustion": "Gasolina",
-      "precio": 102500000,
-      "foto": "https://images.unsplash.com/photo-1594018629235-720c9b287caa?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 7,
-        "nombre": "Tracker",
-        "marca": {
-          "id": 3,
-          "nombre": "Chevrolet"
-        },
-        "caracteristicas": [
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 1,
-          "nombre": "Película de Seguridad Nanocerámica",
-          "stock": 45,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "nombre": "Picanto",
+      "marca_id": 4,
+      "tipo_vehiculo_id": 4
     },
     {
       "id": 8,
-      "placa": "YEK-236",
-      "color": "Gris Metálico",
-      "tipo_combustion": "Diésel",
-      "precio": 192000000,
-      "foto": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 3,
-        "nombre": "Pick-up"
-      },
-      "modelo": {
-        "id": 8,
-        "nombre": "Ranger",
-        "marca": {
-          "id": 4,
-          "nombre": "Ford"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 6,
-            "nombre": "Tracción 4x4",
-            "descripcion": "Tracción integral con selector de terreno",
-            "icono": "icon-4x4"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        }
-      ]
+      "nombre": "Sportage",
+      "marca_id": 4,
+      "tipo_vehiculo_id": 2
     },
     {
       "id": 9,
-      "placa": "BLV-253",
-      "color": "Negro Obsidiana",
-      "tipo_combustion": "Gasolina",
-      "precio": 247500000,
-      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 5,
-        "nombre": "Coupé"
-      },
-      "modelo": {
-        "id": 9,
-        "nombre": "Mustang",
-        "marca": {
-          "id": 4,
-          "nombre": "Ford"
-        },
-        "caracteristicas": [
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          },
-          {
-            "id": 7,
-            "nombre": "6 Airbags",
-            "descripcion": "Bolsas de aire frontales, laterales y de cortina",
-            "icono": "icon-airbag"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "nombre": "Duster",
+      "marca_id": 5,
+      "tipo_vehiculo_id": 2
     },
     {
       "id": 10,
-      "placa": "ESG-270",
-      "color": "Rojo Rubí",
-      "tipo_combustion": "Eléctrico",
-      "precio": 94000000,
-      "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 10,
-        "nombre": "Duster",
-        "marca": {
-          "id": 5,
-          "nombre": "Renault"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 6,
-            "nombre": "Tracción 4x4",
-            "descripcion": "Tracción integral con selector de terreno",
-            "icono": "icon-4x4"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 1,
-          "nombre": "Película de Seguridad Nanocerámica",
-          "stock": 45,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        }
-      ]
+      "nombre": "Kwid",
+      "marca_id": 5,
+      "tipo_vehiculo_id": 4
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": 1,
+      "placa": "AKX100",
+      "color": "Rojo",
+      "precio": 98500000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 1,
+      "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "placa": "BLY137",
+      "color": "Negro",
+      "precio": 115000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 2,
+      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "placa": "CMZ174",
+      "color": "Blanco",
+      "precio": 105000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 3,
+      "foto": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "placa": "DNX211",
+      "color": "Gris",
+      "precio": 189000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 4,
+      "foto": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "placa": "EPY248",
+      "color": "Azul",
+      "precio": 72000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 5,
+      "foto": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "placa": "FRZ285",
+      "color": "Plata",
+      "precio": 88000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 6,
+      "foto": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 7,
+      "placa": "GSX322",
+      "color": "Rojo",
+      "precio": 48000000,
+      "tipo_combustion": "Gasolina",
+      "modelo_id": 7,
+      "foto": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "placa": "HTY359",
+      "color": "Negro",
+      "precio": 142000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 8,
+      "foto": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "placa": "JUZ396",
+      "color": "Blanco",
+      "precio": 92000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 9,
+      "foto": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 10,
+      "placa": "KVX433",
+      "color": "Gris",
+      "precio": 45000000,
+      "tipo_combustion": "Gasolina",
+      "modelo_id": 10,
+      "foto": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 11,
-      "placa": "HZR-287",
-      "color": "Azul Marino",
-      "tipo_combustion": "Gasolina",
-      "precio": 145500000,
-      "foto": "https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 11,
-        "nombre": "Sportage",
-        "marca": {
-          "id": 6,
-          "nombre": "Kia"
-        },
-        "caracteristicas": [
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 5,
-            "nombre": "Techo Panorámico",
-            "descripcion": "Techo corredizo de cristal con filtro UV",
-            "icono": "icon-sunroof"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "placa": "LKY470",
+      "color": "Azul",
+      "precio": 102000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 1,
+      "foto": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 12,
-      "placa": "KGC-304",
-      "color": "Plata Brillante",
-      "tipo_combustion": "Eléctrico",
-      "precio": 135000000,
-      "foto": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 12,
-        "nombre": "Tucson",
-        "marca": {
-          "id": 7,
-          "nombre": "Hyundai"
-        },
-        "caracteristicas": [
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        }
-      ]
+      "placa": "MLZ507",
+      "color": "Plata",
+      "precio": 118000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 2,
+      "foto": "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 13,
-      "placa": "NNN-321",
-      "color": "Verde Oliva",
+      "placa": "NMX544",
+      "color": "Rojo",
+      "precio": 128000000,
       "tipo_combustion": "Eléctrico",
-      "precio": 217500000,
-      "foto": "https://images.unsplash.com/photo-1502014335594-c026800f24ee?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 1,
-        "nombre": "Sedán"
-      },
-      "modelo": {
-        "id": 13,
-        "nombre": "Serie 3",
-        "marca": {
-          "id": 8,
-          "nombre": "BMW"
-        },
-        "caracteristicas": [
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          },
-          {
-            "id": 5,
-            "nombre": "Techo Panorámico",
-            "descripcion": "Techo corredizo de cristal con filtro UV",
-            "icono": "icon-sunroof"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "modelo_id": 3,
+      "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 14,
-      "placa": "QUY-338",
-      "color": "Blanco Perlado",
-      "tipo_combustion": "Gasolina",
-      "precio": 103000000,
-      "foto": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 1,
-        "nombre": "Sedán"
-      },
-      "modelo": {
-        "id": 1,
-        "nombre": "Corolla",
-        "marca": {
-          "id": 1,
-          "nombre": "Toyota"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 7,
-            "nombre": "6 Airbags",
-            "descripcion": "Bolsas de aire frontales, laterales y de cortina",
-            "icono": "icon-airbag"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        }
-      ]
+      "placa": "PNY581",
+      "color": "Negro",
+      "precio": 75000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 5,
+      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 15,
-      "placa": "TBJ-355",
-      "color": "Gris Metálico",
+      "placa": "RPZ618",
+      "color": "Blanco",
+      "precio": 91000000,
       "tipo_combustion": "Diésel",
-      "precio": 192500000,
-      "foto": "https://images.unsplash.com/photo-1501700493788-fa1a4fc9fe62?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 3,
-        "nombre": "Pick-up"
-      },
-      "modelo": {
-        "id": 2,
-        "nombre": "Hilux",
-        "marca": {
-          "id": 1,
-          "nombre": "Toyota"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 6,
-            "nombre": "Tracción 4x4",
-            "descripcion": "Tracción integral con selector de terreno",
-            "icono": "icon-4x4"
-          },
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        }
-      ]
+      "modelo_id": 6,
+      "foto": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 16,
-      "placa": "WIU-372",
-      "color": "Negro Obsidiana",
+      "placa": "SRX655",
+      "color": "Gris",
+      "precio": 52000000,
       "tipo_combustion": "Híbrido",
-      "precio": 165000000,
-      "foto": "https://images.unsplash.com/photo-1643700973089-baa86a1ab9ee?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 3,
-        "nombre": "RAV4",
-        "marca": {
-          "id": 1,
-          "nombre": "Toyota"
-        },
-        "caracteristicas": [
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        }
-      ]
+      "modelo_id": 7,
+      "foto": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 17,
-      "placa": "ZPF-389",
-      "color": "Rojo Rubí",
-      "tipo_combustion": "Gasolina",
-      "precio": 107500000,
-      "foto": "https://images.pexels.com/photos/760015/pexels-photo-760015.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tipo_vehiculo": {
-        "id": 1,
-        "nombre": "Sedán"
-      },
-      "modelo": {
-        "id": 4,
-        "nombre": "Mazda 3",
-        "marca": {
-          "id": 2,
-          "nombre": "Mazda"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 5,
-            "nombre": "Techo Panorámico",
-            "descripcion": "Techo corredizo de cristal con filtro UV",
-            "icono": "icon-sunroof"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 1,
-          "nombre": "Película de Seguridad Nanocerámica",
-          "stock": 45,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "placa": "TSY692",
+      "color": "Azul",
+      "precio": 148000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 8,
+      "foto": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 18,
-      "placa": "CWQ-406",
-      "color": "Azul Marino",
-      "tipo_combustion": "Gasolina",
-      "precio": 153000000,
-      "foto": "https://images.pexels.com/photos/2218068/pexels-photo-2218068.png?auto=compress&cs=tinysrgb&w=800",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 5,
-        "nombre": "CX-5",
-        "marca": {
-          "id": 2,
-          "nombre": "Mazda"
-        },
-        "caracteristicas": [
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          },
-          {
-            "id": 7,
-            "nombre": "6 Airbags",
-            "descripcion": "Bolsas de aire frontales, laterales y de cortina",
-            "icono": "icon-airbag"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "placa": "UTZ729",
+      "color": "Plata",
+      "precio": 96000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 9,
+      "foto": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 19,
-      "placa": "FDB-423",
-      "color": "Plata Brillante",
+      "placa": "VUX766",
+      "color": "Rojo",
+      "precio": 47000000,
       "tipo_combustion": "Gasolina",
-      "precio": 79500000,
-      "foto": "https://images.pexels.com/photos/17855881/pexels-photo-17855881.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tipo_vehiculo": {
-        "id": 4,
-        "nombre": "Hatchback"
-      },
-      "modelo": {
-        "id": 6,
-        "nombre": "Onix",
-        "marca": {
-          "id": 3,
-          "nombre": "Chevrolet"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 6,
-          "nombre": "Estribos Laterales en Aluminio",
-          "stock": 25,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        }
-      ]
+      "modelo_id": 10,
+      "foto": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 20,
-      "placa": "IKM-440",
-      "color": "Verde Oliva",
-      "tipo_combustion": "Gasolina",
-      "precio": 95000000,
-      "foto": "https://images.unsplash.com/photo-1529472119196-cb724127a98e?w=800&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 7,
-        "nombre": "Tracker",
-        "marca": {
-          "id": 3,
-          "nombre": "Chevrolet"
-        },
-        "caracteristicas": [
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "placa": "WVY803",
+      "color": "Negro",
+      "precio": 195000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 4,
+      "foto": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 21,
-      "placa": "LRX-457",
-      "color": "Blanco Perlado",
-      "tipo_combustion": "Diésel",
-      "precio": 194500000,
-      "foto": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=900&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 3,
-        "nombre": "Pick-up"
-      },
-      "modelo": {
-        "id": 8,
-        "nombre": "Ranger",
-        "marca": {
-          "id": 4,
-          "nombre": "Ford"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 6,
-            "nombre": "Tracción 4x4",
-            "descripcion": "Tracción integral con selector de terreno",
-            "icono": "icon-4x4"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          }
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        }
-      ]
+      "placa": "XKZ840",
+      "color": "Blanco",
+      "precio": 110000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 3,
+      "foto": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 22,
-      "placa": "OYI-474",
-      "color": "Gris Metálico",
+      "placa": "YLX877",
+      "color": "Gris",
+      "precio": 99900000,
       "tipo_combustion": "Gasolina",
-      "precio": 250000000,
-      "foto": "https://images.unsplash.com/photo-1441148345475-03a2e82f9719?w=900&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 5,
-        "nombre": "Coupé"
-      },
-      "modelo": {
-        "id": 9,
-        "nombre": "Mustang",
-        "marca": {
-          "id": 4,
-          "nombre": "Ford"
-        },
-        "caracteristicas": [
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          },
-          {
-            "id": 7,
-            "nombre": "6 Airbags",
-            "descripcion": "Bolsas de aire frontales, laterales y de cortina",
-            "icono": "icon-airbag"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "modelo_id": 1,
+      "foto": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "caracteristicas": [
+    {
+      "id": 1,
+      "nombre": "Aire acondicionado",
+      "descripcion": "Climatizador automático de doble zona",
+      "icono": "snowflake"
     },
     {
-      "id": 23,
-      "placa": "RFT-491",
-      "color": "Negro Obsidiana",
-      "tipo_combustion": "Eléctrico",
-      "precio": 96500000,
-      "foto": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=900&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 10,
-        "nombre": "Duster",
-        "marca": {
-          "id": 5,
-          "nombre": "Renault"
-        },
-        "caracteristicas": [
-          {
-            "id": 1,
-            "nombre": "Frenos ABS",
-            "descripcion": "Sistema antibloqueo de frenos en las cuatro ruedas",
-            "icono": "icon-abs"
-          },
-          {
-            "id": 6,
-            "nombre": "Tracción 4x4",
-            "descripcion": "Tracción integral con selector de terreno",
-            "icono": "icon-4x4"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          }
-        }
-      ]
+      "id": 2,
+      "nombre": "Cámara de reversa",
+      "descripcion": "Asistencia visual al estacionar",
+      "icono": "camera"
     },
     {
-      "id": 24,
-      "placa": "UME-508",
-      "color": "Rojo Rubí",
-      "tipo_combustion": "Gasolina",
-      "precio": 138000000,
-      "foto": "https://images.unsplash.com/photo-1568844293986-8d0400bd4745?w=900&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 11,
-        "nombre": "Sportage",
-        "marca": {
-          "id": 6,
-          "nombre": "Kia"
-        },
-        "caracteristicas": [
-          {
-            "id": 3,
-            "nombre": "Cámara de Reversa 360°",
-            "descripcion": "Visión periférica asistida para parqueo",
-            "icono": "icon-camera"
-          },
-          {
-            "id": 5,
-            "nombre": "Techo Panorámico",
-            "descripcion": "Techo corredizo de cristal con filtro UV",
-            "icono": "icon-sunroof"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          }
-        },
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          }
-        }
-      ]
+      "id": 3,
+      "nombre": "Sensores de parqueo",
+      "descripcion": "Sensores delanteros y traseros",
+      "icono": "radar"
     },
     {
-      "id": 25,
-      "placa": "XTP-525",
-      "color": "Azul Marino",
-      "tipo_combustion": "Eléctrico",
-      "precio": 137500000,
-      "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&auto=format&fit=crop",
-      "tipo_vehiculo": {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      "modelo": {
-        "id": 12,
-        "nombre": "Tucson",
-        "marca": {
-          "id": 7,
-          "nombre": "Hyundai"
-        },
-        "caracteristicas": [
-          {
-            "id": 2,
-            "nombre": "Apple CarPlay / Android Auto",
-            "descripcion": "Conectividad inalámbrica para smartphones en pantalla táctil",
-            "icono": "icon-screen"
-          },
-          {
-            "id": 4,
-            "nombre": "Control de Crucero Adaptativo",
-            "descripcion": "Mantiene velocidad y distancia segura automáticamente",
-            "icono": "icon-cruise"
-          }
-        ]
-      },
-      "accesorios": [
-        {
-          "id": 1,
-          "nombre": "Película de Seguridad Nanocerámica",
-          "stock": 45,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          }
-        }
-      ]
+      "id": 4,
+      "nombre": "Pantalla táctil",
+      "descripcion": "Pantalla multimedia con Android Auto y CarPlay",
+      "icono": "monitor"
+    },
+    {
+      "id": 5,
+      "nombre": "Airbags",
+      "descripcion": "Seis airbags de serie",
+      "icono": "shield"
+    },
+    {
+      "id": 6,
+      "nombre": "Frenos ABS",
+      "descripcion": "Sistema antibloqueo con distribución electrónica",
+      "icono": "disc"
+    },
+    {
+      "id": 7,
+      "nombre": "Control crucero",
+      "descripcion": "Velocidad constante en carretera",
+      "icono": "gauge"
+    },
+    {
+      "id": 8,
+      "nombre": "Sunroof",
+      "descripcion": "Techo panorámico eléctrico",
+      "icono": "sun"
+    }
+  ],
+  "vehiculo_caracteristica": [
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 2,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 2,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 2,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 4,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 4,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 4,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 8,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 8,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 8,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 10,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 10,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 10,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 12,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 12,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 12,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 16,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 16,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 16,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 18,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 18,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 18,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 20,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 20,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 20,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 7
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Seguridad"
+    },
+    {
+      "id": 2,
+      "nombre": "Interior"
+    },
+    {
+      "id": 3,
+      "nombre": "Exterior"
+    },
+    {
+      "id": 4,
+      "nombre": "Tecnología"
+    },
+    {
+      "id": 5,
+      "nombre": "Mantenimiento"
+    }
+  ],
+  "accesorios": [
+    {
+      "id": 1,
+      "nombre": "Alarma con GPS",
+      "precio": 420000,
+      "stock": 15,
+      "categoria_id": 1,
+      "foto": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "nombre": "Tapetes de caucho",
+      "precio": 120000,
+      "stock": 40,
+      "categoria_id": 2,
+      "foto": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "nombre": "Kit de luces LED",
+      "precio": 260000,
+      "stock": 25,
+      "categoria_id": 3,
+      "foto": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "nombre": "Cargador inalámbrico",
+      "precio": 150000,
+      "stock": 30,
+      "categoria_id": 4,
+      "foto": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "nombre": "Cobertor impermeable",
+      "precio": 180000,
+      "stock": 18,
+      "categoria_id": 3,
+      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "nombre": "Kit de limpieza",
+      "precio": 95000,
+      "stock": 50,
+      "categoria_id": 5,
+      "foto": "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 7,
+      "nombre": "Cámara de tablero",
+      "precio": 310000,
+      "stock": 12,
+      "categoria_id": 4,
+      "foto": "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "nombre": "Forros de asiento",
+      "precio": 350000,
+      "stock": 10,
+      "categoria_id": 2,
+      "foto": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "nombre": "Extintor y botiquín",
+      "precio": 85000,
+      "stock": 60,
+      "categoria_id": 1,
+      "foto": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 10,
+      "nombre": "Barras de techo",
+      "precio": 290000,
+      "stock": 14,
+      "categoria_id": 3,
+      "foto": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "vehiculo_accesorio": [
+    {
+      "vehiculo_id": 1,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 1,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 1,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 2,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 2,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 2,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 3,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 3,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 3,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 4,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 4,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 4,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 5,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 5,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 5,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 6,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 6,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 6,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 7,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 7,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 7,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 8,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 8,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 8,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 9,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 9,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 9,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 10,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 10,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 10,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 11,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 11,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 11,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 12,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 12,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 12,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 13,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 13,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 13,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 14,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 14,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 14,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 15,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 15,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 15,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 16,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 16,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 16,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 17,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 17,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 17,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 18,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 18,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 18,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 19,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 19,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 19,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 20,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 20,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 20,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 21,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 21,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 21,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 22,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 22,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 22,
+      "accesorio_id": 9
     }
   ],
   "cotizaciones": [
     {
       "id": 1,
-      "fecha": "2026-10-05",
-      "total": 101800000,
-      "usuario": {
-        "id": 4,
-        "nombre": "Valentina Torres",
-        "correo": "valen.torres@hotmail.com",
-        "foto": "https://images.unsplash.com/photo-1490005564410-32c2ff8ada3b?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 1,
-        "placa": "DHL-117",
-        "color": "Gris Metálico",
-        "tipo_combustion": "Gasolina",
-        "precio": 100500000,
-        "foto": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 1,
-          "nombre": "Sedán"
-        },
-        "modelo": {
-          "id": 1,
-          "nombre": "Corolla",
-          "marca": {
-            "id": 1,
-            "nombre": "Toyota"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 2
-        }
-      ]
+      "usuario_id": 3,
+      "vehiculo_id": 1,
+      "fecha": "2026-10-02",
+      "total": 99160000
     },
     {
       "id": 2,
-      "fecha": "2026-10-09",
-      "total": 193250000,
-      "usuario": {
-        "id": 6,
-        "nombre": "Camila Andrea López",
-        "correo": "camila.lopez@yahoo.com",
-        "foto": "https://images.pexels.com/photos/913808/pexels-photo-913808.png?auto=compress&cs=tinysrgb&w=200",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 2,
-        "placa": "GOW-134",
-        "color": "Negro Obsidiana",
-        "tipo_combustion": "Diésel",
-        "precio": 190000000,
-        "foto": "https://images.unsplash.com/photo-1441148345475-03a2e82f9719?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 3,
-          "nombre": "Pick-up"
-        },
-        "modelo": {
-          "id": 2,
-          "nombre": "Hilux",
-          "marca": {
-            "id": 1,
-            "nombre": "Toyota"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          },
-          "cantidad": 1
-        }
-      ]
+      "usuario_id": 4,
+      "vehiculo_id": 5,
+      "fecha": "2026-10-15",
+      "total": 72150000
     },
     {
       "id": 3,
-      "fecha": "2026-10-13",
-      "total": 175750000,
-      "usuario": {
-        "id": 7,
-        "nombre": "Santiago Morales",
-        "correo": "santi.morales@gmail.com",
-        "foto": "https://images.unsplash.com/photo-1453899242646-c74d86b5b8e8?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 3,
-        "placa": "JVH-151",
-        "color": "Rojo Rubí",
-        "tipo_combustion": "Gasolina",
-        "precio": 172500000,
-        "foto": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 2,
-          "nombre": "SUV"
-        },
-        "modelo": {
-          "id": 3,
-          "nombre": "RAV4",
-          "marca": {
-            "id": 1,
-            "nombre": "Toyota"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          },
-          "cantidad": 1
-        },
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          },
-          "cantidad": 2
-        }
-      ]
+      "usuario_id": 5,
+      "vehiculo_id": 8,
+      "fecha": "2026-10-28",
+      "total": 142740000
     },
     {
       "id": 4,
-      "fecha": "2026-10-17",
-      "total": 106950000,
-      "usuario": {
-        "id": 3,
-        "nombre": "Juan Pablo Rodríguez",
-        "correo": "jp.rodriguez@gmail.com",
-        "foto": "https://images.unsplash.com/photo-1461988320302-91bde64fc8e4?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 4,
-        "placa": "MCS-168",
-        "color": "Azul Marino",
-        "tipo_combustion": "Eléctrico",
-        "precio": 105000000,
-        "foto": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 1,
-          "nombre": "Sedán"
-        },
-        "modelo": {
-          "id": 4,
-          "nombre": "Mazda 3",
-          "marca": {
-            "id": 2,
-            "nombre": "Mazda"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 1
-        },
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          },
-          "cantidad": 2
-        }
-      ]
+      "usuario_id": 3,
+      "vehiculo_id": 12,
+      "fecha": "2026-11-05",
+      "total": 118285000
     },
     {
       "id": 5,
-      "fecha": "2026-10-21",
-      "total": 153100000,
-      "usuario": {
-        "id": 4,
-        "nombre": "Valentina Torres",
-        "correo": "valen.torres@hotmail.com",
-        "foto": "https://images.unsplash.com/photo-1490005564410-32c2ff8ada3b?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 5,
-        "placa": "PJD-185",
-        "color": "Plata Brillante",
-        "tipo_combustion": "Híbrido",
-        "precio": 150500000,
-        "foto": "https://images.unsplash.com/photo-1568844293986-8d0400bd4745?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 2,
-          "nombre": "SUV"
-        },
-        "modelo": {
-          "id": 5,
-          "nombre": "CX-5",
-          "marca": {
-            "id": 2,
-            "nombre": "Mazda"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          },
-          "cantidad": 1
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 1
-        }
-      ]
+      "usuario_id": 4,
+      "vehiculo_id": 20,
+      "fecha": "2026-11-12",
+      "total": 195710000
     },
     {
       "id": 6,
-      "fecha": "2026-10-25",
-      "total": 78950000,
-      "usuario": {
-        "id": 6,
-        "nombre": "Camila Andrea López",
-        "correo": "camila.lopez@yahoo.com",
-        "foto": "https://images.pexels.com/photos/913808/pexels-photo-913808.png?auto=compress&cs=tinysrgb&w=200",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 6,
-        "placa": "SQO-202",
-        "color": "Verde Oliva",
-        "tipo_combustion": "Gasolina",
-        "precio": 77000000,
-        "foto": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 4,
-          "nombre": "Hatchback"
-        },
-        "modelo": {
-          "id": 6,
-          "nombre": "Onix",
-          "marca": {
-            "id": 3,
-            "nombre": "Chevrolet"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 1
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          },
-          "cantidad": 2
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "fecha": "2026-10-29",
-      "total": 105100000,
-      "usuario": {
-        "id": 7,
-        "nombre": "Santiago Morales",
-        "correo": "santi.morales@gmail.com",
-        "foto": "https://images.unsplash.com/photo-1453899242646-c74d86b5b8e8?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 7,
-        "placa": "VXZ-219",
-        "color": "Blanco Perlado",
-        "tipo_combustion": "Gasolina",
-        "precio": 102500000,
-        "foto": "https://images.unsplash.com/photo-1594018629235-720c9b287caa?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 2,
-          "nombre": "SUV"
-        },
-        "modelo": {
-          "id": 7,
-          "nombre": "Tracker",
-          "marca": {
-            "id": 3,
-            "nombre": "Chevrolet"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 1,
-          "nombre": "Película de Seguridad Nanocerámica",
-          "stock": 45,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 2
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "fecha": "2026-11-02",
-      "total": 192650000,
-      "usuario": {
-        "id": 3,
-        "nombre": "Juan Pablo Rodríguez",
-        "correo": "jp.rodriguez@gmail.com",
-        "foto": "https://images.unsplash.com/photo-1461988320302-91bde64fc8e4?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 8,
-        "placa": "YEK-236",
-        "color": "Gris Metálico",
-        "tipo_combustion": "Diésel",
-        "precio": 192000000,
-        "foto": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 3,
-          "nombre": "Pick-up"
-        },
-        "modelo": {
-          "id": 8,
-          "nombre": "Ranger",
-          "marca": {
-            "id": 4,
-            "nombre": "Ford"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 1,
-          "nombre": "Película de Seguridad Nanocerámica",
-          "stock": 45,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 1
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "fecha": "2026-11-06",
-      "total": 249450000,
-      "usuario": {
-        "id": 4,
-        "nombre": "Valentina Torres",
-        "correo": "valen.torres@hotmail.com",
-        "foto": "https://images.unsplash.com/photo-1490005564410-32c2ff8ada3b?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 9,
-        "placa": "BLV-253",
-        "color": "Negro Obsidiana",
-        "tipo_combustion": "Gasolina",
-        "precio": 247500000,
-        "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 5,
-          "nombre": "Coupé"
-        },
-        "modelo": {
-          "id": 9,
-          "nombre": "Mustang",
-          "marca": {
-            "id": 4,
-            "nombre": "Ford"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 2,
-          "nombre": "Pernos de Seguridad Antirrobo",
-          "stock": 80,
-          "categoria": {
-            "id": 1,
-            "nombre": "Seguridad y Protección"
-          },
-          "cantidad": 1
-        },
-        {
-          "id": 10,
-          "nombre": "Tiro de Arrastre Certificado",
-          "stock": 22,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          },
-          "cantidad": 1
-        },
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          },
-          "cantidad": 1
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "fecha": "2026-11-10",
-      "total": 97250000,
-      "usuario": {
-        "id": 6,
-        "nombre": "Camila Andrea López",
-        "correo": "camila.lopez@yahoo.com",
-        "foto": "https://images.pexels.com/photos/913808/pexels-photo-913808.png?auto=compress&cs=tinysrgb&w=200",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 10,
-        "placa": "ESG-270",
-        "color": "Rojo Rubí",
-        "tipo_combustion": "Eléctrico",
-        "precio": 94000000,
-        "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 2,
-          "nombre": "SUV"
-        },
-        "modelo": {
-          "id": 10,
-          "nombre": "Duster",
-          "marca": {
-            "id": 5,
-            "nombre": "Renault"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 8,
-          "nombre": "Cojinería en Cuero Ecológico",
-          "stock": 18,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 9,
-          "nombre": "Barras de Techo Transversales",
-          "stock": 35,
-          "categoria": {
-            "id": 5,
-            "nombre": "Carga y Aventura"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 3,
-          "nombre": "Sensor de Parqueo Delantero y Trasero",
-          "stock": 30,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 1
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "fecha": "2026-11-14",
-      "total": 149400000,
-      "usuario": {
-        "id": 7,
-        "nombre": "Santiago Morales",
-        "correo": "santi.morales@gmail.com",
-        "foto": "https://images.unsplash.com/photo-1453899242646-c74d86b5b8e8?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 11,
-        "placa": "HZR-287",
-        "color": "Azul Marino",
-        "tipo_combustion": "Gasolina",
-        "precio": 145500000,
-        "foto": "https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 2,
-          "nombre": "SUV"
-        },
-        "modelo": {
-          "id": 11,
-          "nombre": "Sportage",
-          "marca": {
-            "id": 6,
-            "nombre": "Kia"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 5,
-          "nombre": "Rines de Lujo Bitono 18\"",
-          "stock": 20,
-          "categoria": {
-            "id": 3,
-            "nombre": "Exterior y Estilo"
-          },
-          "cantidad": 2
-        },
-        {
-          "id": 7,
-          "nombre": "Tapetes Termoformados Todo Clima",
-          "stock": 60,
-          "categoria": {
-            "id": 4,
-            "nombre": "Confort Interior"
-          },
-          "cantidad": 2
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "fecha": "2026-11-18",
-      "total": 135650000,
-      "usuario": {
-        "id": 3,
-        "nombre": "Juan Pablo Rodríguez",
-        "correo": "jp.rodriguez@gmail.com",
-        "foto": "https://images.unsplash.com/photo-1461988320302-91bde64fc8e4?w=200&h=200&fit=crop&crop=faces",
-        "rol": {
-          "id": 3,
-          "nombre": "Cliente"
-        }
-      },
-      "vehiculo": {
-        "id": 12,
-        "placa": "KGC-304",
-        "color": "Plata Brillante",
-        "tipo_combustion": "Eléctrico",
-        "precio": 135000000,
-        "foto": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=800&auto=format&fit=crop",
-        "tipo_vehiculo": {
-          "id": 2,
-          "nombre": "SUV"
-        },
-        "modelo": {
-          "id": 12,
-          "nombre": "Tucson",
-          "marca": {
-            "id": 7,
-            "nombre": "Hyundai"
-          }
-        }
-      },
-      "accesorios": [
-        {
-          "id": 4,
-          "nombre": "Sistema de Audio Premium JBL",
-          "stock": 15,
-          "categoria": {
-            "id": 2,
-            "nombre": "Tecnología y Audio"
-          },
-          "cantidad": 1
-        }
-      ]
+      "usuario_id": 5,
+      "vehiculo_id": 16,
+      "fecha": "2026-11-20",
+      "total": 52270000
     }
   ],
-  "filtros": {
-    "tipos_vehiculo": [
-      {
-        "id": 1,
-        "nombre": "Sedán"
-      },
-      {
-        "id": 2,
-        "nombre": "SUV"
-      },
-      {
-        "id": 3,
-        "nombre": "Pick-up"
-      },
-      {
-        "id": 4,
-        "nombre": "Hatchback"
-      },
-      {
-        "id": 5,
-        "nombre": "Coupé"
-      },
-      {
-        "id": 6,
-        "nombre": "Camioneta Van"
-      }
-    ],
-    "marcas": [
-      {
-        "id": 1,
-        "nombre": "Honda",
-        "urlImage": "images/brand_image001.png"
-      },
-      {
-        "id": 2,
-        "nombre": "Chevrolet",
-        "urlImage": "images/brand_image002.png"
-      },
-      {
-        "id": 3,
-        "nombre": "Yamaha",
-        "urlImage": "images/brand_image003.png"
-      },
-      {
-        "id": 4,
-        "nombre": "Suzuki",
-        "urlImage": "images/brand_image004.png"
-      },
-      {
-        "id": 5,
-        "nombre": "Mazda",
-        "urlImage": "images/brand_image005.png"
-      }
-    ],
-    "categorias_accesorios": [
-      {
-        "id": 1,
-        "nombre": "Seguridad y Protección"
-      },
-      {
-        "id": 2,
-        "nombre": "Tecnología y Audio"
-      },
-      {
-        "id": 3,
-        "nombre": "Exterior y Estilo"
-      },
-      {
-        "id": 4,
-        "nombre": "Confort Interior"
-      },
-      {
-        "id": 5,
-        "nombre": "Carga y Aventura"
-      }
-    ]
-  }
+  "cotizacion_accesorio": [
+    {
+      "cotizacion_id": 1,
+      "accesorio_id": 1,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 1,
+      "accesorio_id": 2,
+      "cantidad": 2
+    },
+    {
+      "cotizacion_id": 2,
+      "accesorio_id": 4,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 3,
+      "accesorio_id": 3,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 3,
+      "accesorio_id": 7,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 3,
+      "accesorio_id": 9,
+      "cantidad": 2
+    },
+    {
+      "cotizacion_id": 4,
+      "accesorio_id": 6,
+      "cantidad": 3
+    },
+    {
+      "cotizacion_id": 5,
+      "accesorio_id": 1,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 5,
+      "accesorio_id": 10,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 6,
+      "accesorio_id": 2,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 6,
+      "accesorio_id": 4,
+      "cantidad": 1
+    }
+  ]
 }
