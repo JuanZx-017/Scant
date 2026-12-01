@@ -1,0 +1,1209 @@
+{
+  "_aviso": "Datos ficticios generados con IA. No corresponden a personas ni inventario reales.",
+  "roles": [
+    {
+      "id": 1,
+      "nombre": "Administrador"
+    },
+    {
+      "id": 2,
+      "nombre": "Asesor"
+    },
+    {
+      "id": 3,
+      "nombre": "Cliente"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Carlos Ficticio",
+      "correo": "usuario1@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 1
+    },
+    {
+      "id": 2,
+      "nombre": "Laura Ejemplo",
+      "correo": "usuario2@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 2
+    },
+    {
+      "id": 3,
+      "nombre": "Marta Demo",
+      "correo": "usuario3@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 3
+    },
+    {
+      "id": 4,
+      "nombre": "Andrés Prueba",
+      "correo": "usuario4@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 3
+    },
+    {
+      "id": 5,
+      "nombre": "Sofía Muestra",
+      "correo": "usuario5@ejemplo.com",
+      "contrasena": "hash_ficticio_123",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80",
+      "rol_id": 3
+    }
+  ],
+  "marcas": [
+    {
+      "id": 1,
+      "nombre": "Honda",
+      "urlImage": "/images/brand_image001.png"
+    },
+    {
+      "id": 2,
+      "nombre": "Chevrolet",
+      "urlImage": "/images/brand_image002.png"
+    },
+    {
+      "id": 3,
+      "nombre": "Yamaha",
+      "urlImage": "/images/brand_image003.png"
+    },
+    {
+      "id": 4,
+      "nombre": "Suzuki",
+      "urlImage": "/images/brand_image004.png"
+    },
+    {
+      "id": 5,
+      "nombre": "Mazda",
+      "urlImage": "/images/brand_image005.png"
+    }
+  ],
+  "tipos_vehiculo": [
+    {
+      "id": 1,
+      "nombre": "Sedán"
+    },
+    {
+      "id": 2,
+      "nombre": "SUV"
+    },
+    {
+      "id": 3,
+      "nombre": "Pickup"
+    },
+    {
+      "id": 4,
+      "nombre": "Hatchback"
+    }
+  ],
+  "modelos": [
+    {
+      "id": 1,
+      "nombre": "Mazda 3",
+      "marca_id": 1,
+      "tipo_vehiculo_id": 1
+    },
+    {
+      "id": 2,
+      "nombre": "CX-30",
+      "marca_id": 1,
+      "tipo_vehiculo_id": 2
+    },
+    {
+      "id": 3,
+      "nombre": "Corolla",
+      "marca_id": 2,
+      "tipo_vehiculo_id": 1
+    },
+    {
+      "id": 4,
+      "nombre": "Hilux",
+      "marca_id": 2,
+      "tipo_vehiculo_id": 3
+    },
+    {
+      "id": 5,
+      "nombre": "Onix",
+      "marca_id": 3,
+      "tipo_vehiculo_id": 4
+    },
+    {
+      "id": 6,
+      "nombre": "Tracker",
+      "marca_id": 3,
+      "tipo_vehiculo_id": 2
+    },
+    {
+      "id": 7,
+      "nombre": "Picanto",
+      "marca_id": 4,
+      "tipo_vehiculo_id": 4
+    },
+    {
+      "id": 8,
+      "nombre": "Sportage",
+      "marca_id": 4,
+      "tipo_vehiculo_id": 2
+    },
+    {
+      "id": 9,
+      "nombre": "Duster",
+      "marca_id": 5,
+      "tipo_vehiculo_id": 2
+    },
+    {
+      "id": 10,
+      "nombre": "Kwid",
+      "marca_id": 5,
+      "tipo_vehiculo_id": 4
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": 1,
+      "placa": "AKX100",
+      "color": "Rojo",
+      "precio": 98500000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 1,
+      "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "placa": "BLY137",
+      "color": "Negro",
+      "precio": 115000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 2,
+      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "placa": "CMZ174",
+      "color": "Blanco",
+      "precio": 105000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 3,
+      "foto": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "placa": "DNX211",
+      "color": "Gris",
+      "precio": 189000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 4,
+      "foto": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "placa": "EPY248",
+      "color": "Azul",
+      "precio": 72000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 5,
+      "foto": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "placa": "FRZ285",
+      "color": "Plata",
+      "precio": 88000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 6,
+      "foto": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 7,
+      "placa": "GSX322",
+      "color": "Rojo",
+      "precio": 48000000,
+      "tipo_combustion": "Gasolina",
+      "modelo_id": 7,
+      "foto": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "placa": "HTY359",
+      "color": "Negro",
+      "precio": 142000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 8,
+      "foto": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "placa": "JUZ396",
+      "color": "Blanco",
+      "precio": 92000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 9,
+      "foto": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 10,
+      "placa": "KVX433",
+      "color": "Gris",
+      "precio": 45000000,
+      "tipo_combustion": "Gasolina",
+      "modelo_id": 10,
+      "foto": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 11,
+      "placa": "LKY470",
+      "color": "Azul",
+      "precio": 102000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 1,
+      "foto": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 12,
+      "placa": "MLZ507",
+      "color": "Plata",
+      "precio": 118000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 2,
+      "foto": "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 13,
+      "placa": "NMX544",
+      "color": "Rojo",
+      "precio": 128000000,
+      "tipo_combustion": "Eléctrico",
+      "modelo_id": 3,
+      "foto": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 14,
+      "placa": "PNY581",
+      "color": "Negro",
+      "precio": 75000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 5,
+      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 15,
+      "placa": "RPZ618",
+      "color": "Blanco",
+      "precio": 91000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 6,
+      "foto": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 16,
+      "placa": "SRX655",
+      "color": "Gris",
+      "precio": 52000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 7,
+      "foto": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 17,
+      "placa": "TSY692",
+      "color": "Azul",
+      "precio": 148000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 8,
+      "foto": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 18,
+      "placa": "UTZ729",
+      "color": "Plata",
+      "precio": 96000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 9,
+      "foto": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 19,
+      "placa": "VUX766",
+      "color": "Rojo",
+      "precio": 47000000,
+      "tipo_combustion": "Gasolina",
+      "modelo_id": 10,
+      "foto": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 20,
+      "placa": "WVY803",
+      "color": "Negro",
+      "precio": 195000000,
+      "tipo_combustion": "Diésel",
+      "modelo_id": 4,
+      "foto": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 21,
+      "placa": "XKZ840",
+      "color": "Blanco",
+      "precio": 110000000,
+      "tipo_combustion": "Híbrido",
+      "modelo_id": 3,
+      "foto": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 22,
+      "placa": "YLX877",
+      "color": "Gris",
+      "precio": 99900000,
+      "tipo_combustion": "Gasolina",
+      "modelo_id": 1,
+      "foto": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "caracteristicas": [
+    {
+      "id": 1,
+      "nombre": "Aire acondicionado",
+      "descripcion": "Climatizador automático de doble zona",
+      "icono": "snowflake"
+    },
+    {
+      "id": 2,
+      "nombre": "Cámara de reversa",
+      "descripcion": "Asistencia visual al estacionar",
+      "icono": "camera"
+    },
+    {
+      "id": 3,
+      "nombre": "Sensores de parqueo",
+      "descripcion": "Sensores delanteros y traseros",
+      "icono": "radar"
+    },
+    {
+      "id": 4,
+      "nombre": "Pantalla táctil",
+      "descripcion": "Pantalla multimedia con Android Auto y CarPlay",
+      "icono": "monitor"
+    },
+    {
+      "id": 5,
+      "nombre": "Airbags",
+      "descripcion": "Seis airbags de serie",
+      "icono": "shield"
+    },
+    {
+      "id": 6,
+      "nombre": "Frenos ABS",
+      "descripcion": "Sistema antibloqueo con distribución electrónica",
+      "icono": "disc"
+    },
+    {
+      "id": 7,
+      "nombre": "Control crucero",
+      "descripcion": "Velocidad constante en carretera",
+      "icono": "gauge"
+    },
+    {
+      "id": 8,
+      "nombre": "Sunroof",
+      "descripcion": "Techo panorámico eléctrico",
+      "icono": "sun"
+    }
+  ],
+  "vehiculo_caracteristica": [
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 1,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 2,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 2,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 2,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 3,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 4,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 4,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 4,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 5,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 6,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 7,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 8,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 8,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 8,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 9,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 10,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 10,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 10,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 11,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 12,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 12,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 12,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 13,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 14,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 15,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 16,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 16,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 16,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 17,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 18,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 18,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 18,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 4
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 19,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 20,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 20,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 20,
+      "caracteristica_id": 7
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 2
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 6
+    },
+    {
+      "vehiculo_id": 21,
+      "caracteristica_id": 8
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 1
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 3
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 5
+    },
+    {
+      "vehiculo_id": 22,
+      "caracteristica_id": 7
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Seguridad"
+    },
+    {
+      "id": 2,
+      "nombre": "Interior"
+    },
+    {
+      "id": 3,
+      "nombre": "Exterior"
+    },
+    {
+      "id": 4,
+      "nombre": "Tecnología"
+    },
+    {
+      "id": 5,
+      "nombre": "Mantenimiento"
+    }
+  ],
+  "accesorios": [
+    {
+      "id": 1,
+      "nombre": "Alarma con GPS",
+      "precio": 420000,
+      "stock": 15,
+      "categoria_id": 1,
+      "foto": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "nombre": "Tapetes de caucho",
+      "precio": 120000,
+      "stock": 40,
+      "categoria_id": 2,
+      "foto": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "nombre": "Kit de luces LED",
+      "precio": 260000,
+      "stock": 25,
+      "categoria_id": 3,
+      "foto": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "nombre": "Cargador inalámbrico",
+      "precio": 150000,
+      "stock": 30,
+      "categoria_id": 4,
+      "foto": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "nombre": "Cobertor impermeable",
+      "precio": 180000,
+      "stock": 18,
+      "categoria_id": 3,
+      "foto": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "nombre": "Kit de limpieza",
+      "precio": 95000,
+      "stock": 50,
+      "categoria_id": 5,
+      "foto": "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 7,
+      "nombre": "Cámara de tablero",
+      "precio": 310000,
+      "stock": 12,
+      "categoria_id": 4,
+      "foto": "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "nombre": "Forros de asiento",
+      "precio": 350000,
+      "stock": 10,
+      "categoria_id": 2,
+      "foto": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "nombre": "Extintor y botiquín",
+      "precio": 85000,
+      "stock": 60,
+      "categoria_id": 1,
+      "foto": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 10,
+      "nombre": "Barras de techo",
+      "precio": 290000,
+      "stock": 14,
+      "categoria_id": 3,
+      "foto": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "vehiculo_accesorio": [
+    {
+      "vehiculo_id": 1,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 1,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 1,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 2,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 2,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 2,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 3,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 3,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 3,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 4,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 4,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 4,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 5,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 5,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 5,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 6,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 6,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 6,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 7,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 7,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 7,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 8,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 8,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 8,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 9,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 9,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 9,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 10,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 10,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 10,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 11,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 11,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 11,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 12,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 12,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 12,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 13,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 13,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 13,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 14,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 14,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 14,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 15,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 15,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 15,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 16,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 16,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 16,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 17,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 17,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 17,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 18,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 18,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 18,
+      "accesorio_id": 9
+    },
+    {
+      "vehiculo_id": 19,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 19,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 19,
+      "accesorio_id": 10
+    },
+    {
+      "vehiculo_id": 20,
+      "accesorio_id": 1
+    },
+    {
+      "vehiculo_id": 20,
+      "accesorio_id": 4
+    },
+    {
+      "vehiculo_id": 20,
+      "accesorio_id": 7
+    },
+    {
+      "vehiculo_id": 21,
+      "accesorio_id": 2
+    },
+    {
+      "vehiculo_id": 21,
+      "accesorio_id": 5
+    },
+    {
+      "vehiculo_id": 21,
+      "accesorio_id": 8
+    },
+    {
+      "vehiculo_id": 22,
+      "accesorio_id": 3
+    },
+    {
+      "vehiculo_id": 22,
+      "accesorio_id": 6
+    },
+    {
+      "vehiculo_id": 22,
+      "accesorio_id": 9
+    }
+  ],
+  "cotizaciones": [
+    {
+      "id": 1,
+      "usuario_id": 3,
+      "vehiculo_id": 1,
+      "fecha": "2026-10-02",
+      "total": 99160000
+    },
+    {
+      "id": 2,
+      "usuario_id": 4,
+      "vehiculo_id": 5,
+      "fecha": "2026-10-15",
+      "total": 72150000
+    },
+    {
+      "id": 3,
+      "usuario_id": 5,
+      "vehiculo_id": 8,
+      "fecha": "2026-10-28",
+      "total": 142740000
+    },
+    {
+      "id": 4,
+      "usuario_id": 3,
+      "vehiculo_id": 12,
+      "fecha": "2026-11-05",
+      "total": 118285000
+    },
+    {
+      "id": 5,
+      "usuario_id": 4,
+      "vehiculo_id": 20,
+      "fecha": "2026-11-12",
+      "total": 195710000
+    },
+    {
+      "id": 6,
+      "usuario_id": 5,
+      "vehiculo_id": 16,
+      "fecha": "2026-11-20",
+      "total": 52270000
+    }
+  ],
+  "cotizacion_accesorio": [
+    {
+      "cotizacion_id": 1,
+      "accesorio_id": 1,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 1,
+      "accesorio_id": 2,
+      "cantidad": 2
+    },
+    {
+      "cotizacion_id": 2,
+      "accesorio_id": 4,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 3,
+      "accesorio_id": 3,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 3,
+      "accesorio_id": 7,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 3,
+      "accesorio_id": 9,
+      "cantidad": 2
+    },
+    {
+      "cotizacion_id": 4,
+      "accesorio_id": 6,
+      "cantidad": 3
+    },
+    {
+      "cotizacion_id": 5,
+      "accesorio_id": 1,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 5,
+      "accesorio_id": 10,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 6,
+      "accesorio_id": 2,
+      "cantidad": 1
+    },
+    {
+      "cotizacion_id": 6,
+      "accesorio_id": 4,
+      "cantidad": 1
+    }
+  ]
+}
